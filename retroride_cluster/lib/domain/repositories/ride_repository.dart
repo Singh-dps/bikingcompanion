@@ -1,0 +1,8 @@
+import '../entities/ride.dart';
+
+abstract class RideRepository {
+  Future<List<Ride>> getAllRides();
+  Future<Ride?> getRide(String id);
+  Future<void> saveRide(Ride ride);
+  Future<void> deleteRide(String id);
+}
